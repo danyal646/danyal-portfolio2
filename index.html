@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Danyal Khan - AI Student, Web Developer & Content Creator">
+    <meta name="keywords" content="AI, Web Development, Portfolio, Danyal Khan, Peshawar">
+    <meta name="author" content="Danyal Khan">
+    <title>Danyal Khan - AI Student & Web Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loader">
+            <div class="loader-inner"></div>
+        </div>
+        <p>Loading Portfolio...</p>
+    </div>
+
+    <!-- Particles Background -->
+    <div id="particlesContainer" class="particles-container"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-text">DK</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Danyal Khan</span>
+                </h1>
+                <div class="typing-container">
+                    <p class="typing-text">
+                        <span class="typing"></span>
+                    </p>
+                </div>
+                <p class="hero-description">
+                    An AI Student & Future AI Engineer passionate about building intelligent solutions and creating amazing web experiences.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">
+                        <span>Download CV</span>
+                        <span class="btn-icon">↓</span>
+                    </button>
+                    <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                        <span>Get in Touch</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                </div>
+                <div class="hero-info">
+                    <p>📍 Peshawar, Pakistan</p>
+                    <p>🎓 Class 10 Student</p>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <div class="placeholder-icon">👨‍💻</div>
+                    <p>Your Photo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-paragraph">
+                        I'm a passionate Class 10 student from Peshawar, Pakistan, deeply interested in Artificial Intelligence and Web Development.
+                        I love exploring cutting-edge technologies and using AI tools to create innovative projects.
+                    </p>
+                    <p class="about-paragraph">
+                        My journey started with curiosity about how things work, and now I'm focused on mastering AI and full-stack web development.
+                        I believe in continuous learning and applying knowledge to real-world problems.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🎯</span>
+                            <div>
+                                <h4>Goal</h4>
+                                <p>Become a Professional AI Engineer</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">💡</span>
+                            <div>
+                                <h4>Focus</h4>
+                                <p>AI & Full Stack Development</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🚀</span>
+                            <div>
+                                <h4>Passion</h4>
+                                <p>Building Real-World Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-placeholder">
+                        <div class="placeholder-icon">🎨</div>
+                        <p>About Photo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <!-- Web Development Skills -->
+                <div class="skill-category">
+                    <h3 class="category-title">Web Development</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML5</span>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">CSS3</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming Skills -->
+                <div class="skill-category">
+                    <h3 class="category-title">Programming</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Python</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Problem Solving</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI & Tools -->
+                <div class="skill-category">
+                    <h3 class="category-title">AI & Tools</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">AI & ML Basics</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Prompt Engineering</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">ChatGPT & Claude</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="skill-category">
+                    <h3 class="category-title">Tools & Platforms</h3>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">GitHub</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">VS Code</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glassmorphism">
+                    <div class="project-image">
+                        <div class="placeholder-icon">🛍️</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Jaddah Shopping Mall</h3>
+                        <p class="project-description">
+                            A modern e-commerce website for Jaddah Shopping Mall with product listings, shopping cart, and checkout functionality.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="btn-sm btn-primary">Live Demo</button>
+                            <button class="btn-sm btn-secondary">GitHub</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glassmorphism">
+                    <div class="project-image">
+                        <div class="placeholder-icon">🎮</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Gaming Website</h3>
+                        <p class="project-description">
+                            Interactive gaming portal with game listings, reviews, and community features for gamers.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="btn-sm btn-primary">Live Demo</button>
+                            <button class="btn-sm btn-secondary">GitHub</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glassmorphism">
+                    <div class="project-image">
+                        <div class="placeholder-icon">📚</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Study Notes Website</h3>
+                        <p class="project-description">
+                            Comprehensive study notes platform with organized topics, searchable content, and downloadable materials.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="btn-sm btn-primary">Live Demo</button>
+                            <button class="btn-sm btn-secondary">GitHub</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glassmorphism">
+                    <div class="project-image">
+                        <div class="placeholder-icon">🎨</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Handmade Crafts Store</h3>
+                        <p class="project-description">
+                            Beautiful e-commerce platform showcasing handmade crafts with detailed product pages and secure transactions.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="btn-sm btn-primary">Live Demo</button>
+                            <button class="btn-sm btn-secondary">GitHub</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glassmorphism">
+                    <div class="project-image">
+                        <div class="placeholder-icon">🤖</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">AI Chatbot</h3>
+                        <p class="project-description">
+                            Intelligent chatbot powered by AI with natural language processing and context-aware responses.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">AI/ML</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-buttons">
+                            <button class="btn-sm btn-primary">Live Demo</button>
+                            <button class="btn-sm btn-secondary">GitHub</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="section-container">
+            <h2 class="section-title">Education & Learning</h2>
+            <div class="education-content">
+                <div class="education-card glassmorphism">
+                    <div class="education-icon">🎓</div>
+                    <h3>Class 10 Student</h3>
+                    <p class="education-school">Currently Studying</p>
+                    <p class="education-description">Balancing academics with passion for technology and AI</p>
+                </div>
+                <div class="education-card glassmorphism">
+                    <div class="education-icon">🚀</div>
+                    <h3>Future AI Engineer</h3>
+                    <p class="education-school">Goal</p>
+                    <p class="education-description">Pursuing higher education in AI and Machine Learning</p>
+                </div>
+                <div class="education-card glassmorphism">
+                    <div class="education-icon">💻</div>
+                    <h3>Self-Taught Developer</h3>
+                    <p class="education-school">Learning Path</p>
+                    <p class="education-description">Building projects and mastering web development</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Journey Timeline -->
+    <section id="timeline" class="timeline">
+        <div class="section-container">
+            <h2 class="section-title">Learning Journey</h2>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content glassmorphism">
+                        <h4>Discovered Programming</h4>
+                        <p>Started learning HTML, CSS, and JavaScript</p>
+                        <span class="timeline-date">2024</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content glassmorphism">
+                        <h4>Built First Website</h4>
+                        <p>Created responsive web pages and projects</p>
+                        <span class="timeline-date">Early 2025</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content glassmorphism">
+                        <h4>Explored AI & ML</h4>
+                        <p>Started learning AI tools and prompt engineering</p>
+                        <span class="timeline-date">Mid 2025</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content glassmorphism">
+                        <h4>Advanced Projects</h4>
+                        <p>Building complex projects with AI integration</p>
+                        <span class="timeline-date">2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="certificates">
+        <div class="section-container">
+            <h2 class="section-title">Certificates & Achievements</h2>
+            <div class="certificates-grid">
+                <div class="certificate-card glassmorphism">
+                    <div class="certificate-icon">📜</div>
+                    <h4>Web Development Basics</h4>
+                    <p class="certificate-issuer">Online Platform</p>
+                    <p class="certificate-date">2025</p>
+                </div>
+                <div class="certificate-card glassmorphism">
+                    <div class="certificate-icon">🏆</div>
+                    <h4>AI Fundamentals</h4>
+                    <p class="certificate-issuer">Learning Academy</p>
+                    <p class="certificate-date">2025</p>
+                </div>
+                <div class="certificate-card glassmorphism">
+                    <div class="certificate-icon">🎯</div>
+                    <h4>JavaScript Mastery</h4>
+                    <p class="certificate-issuer">Tech Institute</p>
+                    <p class="certificate-date">2026</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="section-container">
+            <h2 class="section-title">Services I Offer</h2>
+            <div class="services-grid">
+                <div class="service-card glassmorphism">
+                    <div class="service-icon">👨‍💼</div>
+                    <h3>Portfolio Websites</h3>
+                    <p>Custom, modern portfolio websites to showcase your work and skills professionally</p>
+                </div>
+                <div class="service-card glassmorphism">
+                    <div class="service-icon">🏢</div>
+                    <h3>Business Websites</h3>
+                    <p>Professional business websites with all essential features for your company online presence</p>
+                </div>
+                <div class="service-card glassmorphism">
+                    <div class="service-icon">📱</div>
+                    <h3>Landing Pages</h3>
+                    <p>Conversion-focused landing pages designed to capture leads and drive sales</p>
+                </div>
+                <div class="service-card glassmorphism">
+                    <div class="service-icon">🤖</div>
+                    <h3>AI Prompt Engineering</h3>
+                    <p>Expert prompt engineering for ChatGPT, Claude, and other AI tools to maximize results</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="stats" class="statistics">
+        <div class="section-container">
+            <h2 class="section-title">By The Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-card glassmorphism">
+                    <div class="stat-number" data-target="5">0</div>
+                    <p class="stat-label">Projects Completed</p>
+                </div>
+                <div class="stat-card glassmorphism">
+                    <div class="stat-number" data-target="500">0</div>
+                    <p class="stat-label">Hours Learning</p>
+                </div>
+                <div class="stat-card glassmorphism">
+                    <div class="stat-number" data-target="10">0</div>
+                    <p class="stat-label">Technologies Learned</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="section-container">
+            <h2 class="section-title">What Others Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card glassmorphism">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Danyal created an amazing portfolio website for me. His attention to detail and modern design skills are exceptional!"
+                    </p>
+                    <div class="testimonial-author">
+                        <p class="author-name">Ahmed Khan</p>
+                        <p class="author-role">Business Owner</p>
+                    </div>
+                </div>
+                <div class="testimonial-card glassmorphism">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "His knowledge of AI and prompt engineering helped us significantly improve our project workflow. Highly recommended!"
+                    </p>
+                    <div class="testimonial-author">
+                        <p class="author-name">Sara Ahmed</p>
+                        <p class="author-role">Tech Lead</p>
+                    </div>
+                </div>
+                <div class="testimonial-card glassmorphism">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">
+                        "Despite being a student, Danyal's professionalism and technical skills are impressive. Great to work with!"
+                    </p>
+                    <div class="testimonial-author">
+                        <p class="author-name">Hassan Ali</p>
+                        <p class="author-role">Startup Founder</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <form id="contactForm" class="contact-form glassmorphism">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required placeholder="Type your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+
+                <div class="contact-info">
+                    <h3>Connect With Me</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link glassmorphism" title="Facebook">
+                            <span>f</span>
+                        </a>
+                        <a href="#" class="social-link glassmorphism" title="LinkedIn">
+                            <span>in</span>
+                        </a>
+                        <a href="#" class="social-link glassmorphism" title="GitHub">
+                            <span>⚙️</span>
+                        </a>
+                        <a href="#" class="social-link glassmorphism" title="TikTok">
+                            <span>▶</span>
+                        </a>
+                    </div>
+                    <div class="contact-details">
+                        <p><strong>Email:</strong> contact@danyalkhan.com</p>
+                        <p><strong>Location:</strong> Peshawar, Pakistan</p>
+                        <p><strong>Available:</strong> For Freelance Projects</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Danyal Khan</h4>
+                    <p>AI Student & Web Developer</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">UI/UX Design</a></li>
+                        <li><a href="#services">Prompt Engineering</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Danyal Khan. All rights reserved.</p>
+                <p class="footer-credit">Crafted with <span style="color: #ff6b9d;">❤</span> using HTML, CSS & JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        ↑
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
